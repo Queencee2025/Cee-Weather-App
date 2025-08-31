@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My weather app</title>
+    <!-- Weather API: https://openweathermap.org/api -->
+    <!-- Get your free API key and replace 'YOUR_API_KEY_HERE' in script.js -->
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div id="entrance" class="entrance-container">
+        <img src="assets/weathericon.jpg" alt="Weather Icon" class="entrance-icon">
+        <h1 class="entrance-title">Welcome to Weather App</h1>
+        <p class="entrance-desc">Get the latest weather updates instantly!</p>
+        <button id="enter-btn">Enter</button>
+    </div>
+    <div id="main-app" style="display:none;">
+        <div class="weather-card">
+            <div class="weather-header">
+                <span class="weather-location">Asaba</span>
+                <span class="weather-status">Updating</span>
+            </div>
+            <div class="weather-search">
+                <input type="text" id="city-input" placeholder="Enter city" />
+                <button id="search-btn">Search</button>
+            </div>
+            <div class="weather-main">
+                <img src="assets/weathericon.jpg" alt="Weather Icon" class="weather-main-icon">
+                <div class="weather-temp">23°</div>
+                <div class="weather-desc">Thunderclouds</div>
+            </div>
+            <div class="weather-details">
+                <div><span>13 km/h</span><br><small>Wind</small></div>
+                <div><span>24%</span><br><small>Humidity</small></div>
+                <div><span>87%</span><br><small>Rain</small></div>
+            </div>
+            <div class="weather-forecast-hourly">
+                <div class="hour-card active">
+                    <span>23°</span>
+                    <img src="assets/weathericon.jpg" alt="Thunder" class="hour-icon">
+                    <span>09:00</span>
+                </div>
+                <div class="hour-card">
+                    <span>21°</span>
+                    <img src="assets/weathericon.jpg" alt="Thunder" class="hour-icon">
+                    <span>11:00</span>
+                </div>
+                <div class="hour-card">
+                    <span>22°</span>
+                    <img src="assets/weathericon.jpg" alt="Rain" class="hour-icon">
+                    <span>12:00</span>
+                </div>
+                <div class="hour-card">
+                    <span>19°</span>
+                    <img src="assets/weathericon.jpg" alt="Wind" class="hour-icon">
+                    <span>01:00</span>
+                </div>
+            </div>
+        </div>
+        <div class="weather-card-7days">
+            <div class="weather-7days-header">
+                <span>7 days</span>
+                <span class="weather-7days-tomorrow">
+                    <img src="assets/weathericon.jpg" alt="Rainy" class="weather-7days-icon">
+                    <span>Tomorrow</span>
+                    <span class="weather-7days-temp">20°/17°</span>
+                </span>
+            </div>
+            <div class="weather-7days-details">
+                <div><span>12 km/h</span><br><small>Wind</small></div>
+                <div><span>22%</span><br><small>Humidity</small></div>
+                <div><span>72%</span><br><small>Rain</small></div>
+            </div>
+            <div class="weather-7days-list">
+                <div class="weather-7days-item"><span>Mon</span><img src="assets/rainy.jpg" alt="Rainy" class="weather-7days-icon"><span>Rainy</span><span class="weather-7days-temp">+20°/+14°</span></div>
+                <div class="weather-7days-item"><span>Tue</span><img src="assets/cloudy.jpg" alt="Windy" class="weather-7days-icon"><span>Windy</span><span class="weather-7days-temp">+22°/+16°</span></div>
+                <div class="weather-7days-item"><span>Wed</span><img src="assets/cloud.s.jpg" alt="cool-breeze" class="weather-7days-icon"><span>cool-breeze</span><span class="weather-7days-temp">+19°/+13°</span></div>
+                <div class="weather-7days-item"><span>Thu</span><img src="assets/drizzle.jpg" alt="Slow" class="weather-7days-icon"><span>Slow</span><span class="weather-7days-temp">+18°/+12°</span></div>
+                <div class="weather-7days-item"><span>Fri</span><img src="assets/thunder.jpg" alt="Thunder" class="weather-7days-icon"><span>Thunder</span><span class="weather-7days-temp">+23°/+19°</span></div>
+                <div class="weather-7days-item"><span>Sat</span><img src="assets/sunny.jpg" alt="sunny" class="weather-7days-icon"><span>sunny</span><span class="weather-7days-temp">+25°/+17°</span></div>
+                <div class="weather-7days-item"><span>Sun</span><img src="assets/storm.jpg" alt="Storm" class="weather-7days-icon"><span>Storm</span><span class="weather-7days-temp">+21°/+18°</span></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
